@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123c3a">
+  <meta name="description" content="Phòng ôn tập Công nghệ phần mềm CO3001. Bài giảng tiếng Việt, quiz theo từng mục, ôn chương và đề thi có giải thích.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2713%27 fill=%27%23123c3a%27/%3E%3Ctext x=%277%27 y=%2742%27 font-size=%2734%27 fill=%27white%27 font-family=%27sans-serif%27%3Ese_%3C/text%3E%3C/svg%3E">
+  <title>Công nghệ phần mềm · Phòng ôn tập</title>
+  <link rel="stylesheet" href="assets/site.css?v=3c673fe818">
+</head>
+<body>
+  <a class="skip-link" href="#main">Đến nội dung chính</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <button class="mobile-menu" aria-label="Mở mục lục" aria-expanded="false" aria-controls="sidebar" data-action="menu"><span></span><span></span><span></span></button>
+      <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">se<span>_</span></span><span>Công nghệ phần mềm<small>CO3001 · PHÒNG ÔN TẬP</small></span></a>
+      <nav class="top-nav" aria-label="Điều hướng chính"><a href="#home" data-nav="home">Lộ trình học</a><a href="#practice" data-nav="practice">Luyện trắc nghiệm</a><a href="#exams" data-nav="exams">Phòng thi</a></nav>
+      <a class="notebook-link" href="#notebook">Sổ ôn tập <span id="saved-count">0</span></a>
+    </div>
+  </header>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Mục lục khóa học"></aside>
+    <button class="sidebar-backdrop" data-action="menu" aria-label="Đóng mục lục" tabindex="-1"></button>
+    <main id="main" tabindex="-1"><div class="content"><p>Đang tải bài học…</p></div></main>
+  </div>
+  <footer class="footer"><span>CO3001 <span aria-hidden="true">/</span> Công nghệ phần mềm</span><a href="#sources">Tài liệu và nguồn câu hỏi</a><span>Tiến độ được lưu trên trình duyệt này</span></footer>
+  <div class="toast" role="status" id="toast" hidden></div>
+  <dialog id="confirm-dialog"><form method="dialog"><h2 id="dialog-title">Nộp bài?</h2><p id="dialog-text"></p><div class="actions"><button class="btn secondary" value="cancel">Quay lại</button><button class="btn primary" id="dialog-confirm" value="confirm">Nộp bài</button></div></form></dialog>
+  <script src="assets/course.js?v=67b4d930ae"></script>
+  <script src="assets/app.js?v=120a7f60ed"></script>
+</body>
+</html>
